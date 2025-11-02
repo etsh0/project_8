@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup Window</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="d-flex justify-content-center align-items-center vh-100 position-relative">
+        <div class="profile d-flex justify-content-center align-items-center flex-column">
+            <div class="profile-image rounded-circle mb-2">
+                <img class="rounded-circle w-100 h-100 object-fit-cover" src="./imgs/5b62c6fe017dd4e27bc4c1510178ac0d~tplv-tiktokx-cropcenter_1080_1080.jpeg" alt="">
+            </div>
+            <span class="name fs-5 fw-bold ">Ahmed Hesham</span>
+            <span class="job fs-5 fw-bold">Frontend Developer</span>
+            <div class="button">
+                <button type="button" id="hireBtn" class="btn btn-dark mt-2 fs-5">Hire Me</button>
+            </div>
+        </div>
+        <div class="popup-container w-100 h-100 position-absolute d-flex justify-content-center align-items-center active">
+            <div class="popup-box bg-white p-4 rounded-3 w-100 position-relative">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-x-lg position-absolute close closeBtn" viewBox="0 0 16 16">
+                    <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z"/>
+                </svg>
+                <div class="profile-text d-flex  align-items-center">
+                    <img class="rounded-circle object-fit-cover" src="./imgs/5b62c6fe017dd4e27bc4c1510178ac0d~tplv-tiktokx-cropcenter_1080_1080.jpeg" alt="">
+                    <div class="text d-flex flex-column ms-3">  
+                        <span class="name fs-5  text-dark">Ahmed Hesham</span>
+                        <span class="job fs-5 text-dark">Frontend Developer</span>
+                    </div>
+                </div>
+                <textarea class="w-100 mt-4 border border-light-subtle p-2" placeholder="Enter your message"></textarea>
+                <div class="btns mt-2 d-flex justify-content-end gap-2">
+                    <button type="button" class="btn btn-dark closeBtn">Cancel</button>
+                    <button type="button" class="btn btn-dark ">Send</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js" integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
